@@ -1,0 +1,4 @@
+[build]
+  command = "npm run build"
+  # Nitro's Netlify preset writes static assets to dist/ (not dist/client).
+  publish = "dist"
